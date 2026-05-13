@@ -2,6 +2,9 @@
 
 Lumina runs a large language model across three physically separate machines by splitting its transformer layers between them. A **Tracker** service dynamically recalculates the optimal split boundaries at runtime based on each node's available VRAM, distributing the assignment via a versioned REST API.
 
+## Demo
+Demo Video Link: https://youtu.be/2bUURF4gEjE
+
 ## How It Works
 
 ```
